@@ -1,0 +1,31 @@
+.text {
+  text-align:center;
+  margin: 5px auto;
+  padding:5px;
+}
+
+.body {
+  font-family: monospace;
+}
+
+
+.gallery {
+    display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 5px  5px;
+}
+.gallery img {
+    flex:1 1 0px;
+    height:600px;
+  object-fit: contain;
+}
+.gallery::after {
+  content: "";
+  width: 350px;
+}
